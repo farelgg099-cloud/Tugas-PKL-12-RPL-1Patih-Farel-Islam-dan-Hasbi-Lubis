@@ -1,0 +1,116 @@
+/* Reset & base */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(90deg, #6e0b86 0%, #c215ee 100%);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 400px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(114, 0, 38, 0.4);
+  color: #3a0ca3;
+  padding: 2.5rem 2rem;
+  text-align: center;
+}
+
+.login-box h2 {
+  margin: 0 0 0.5rem;
+  font-weight: 700;
+  font-size: 2rem;
+  color: #6e0b86;
+  user-select: none;
+}
+
+.login-desc {
+  margin: 0 0 1.5rem;
+  font-weight: 500;
+  color: #ae3ec9;
+  user-select: none;
+}
+
+.error {
+  background-color: #ff4d6d;
+  color: #fff;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  user-select: none;
+  box-shadow: 0 2px 8px rgba(255, 77, 109, 0.6);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+label {
+  font-weight: 600;
+  text-align: left;
+  user-select: none;
+  color: #6e0b86;
+}
+
+input[type="text"],
+input[type="password"] {
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 2px solid #ae3ec9;
+  border-radius: 10px;
+  transition: border-color 0.3s ease;
+  color: #3a0ca3;
+  background: #faf8ff;
+  outline-offset: 2px;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+  border-color: #6e0b86;
+  outline: none;
+  box-shadow: 0 0 10px #ae3ec9;
+  background: #fff;
+}
+
+button[type="submit"] {
+  background-color: #6e0b86;
+  color: #fff;
+  font-weight: 700;
+  padding: 0.85rem 0;
+  font-size: 1.1rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(114, 0, 38, 0.6);
+  border: none;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  user-select: none;
+}
+
+button[type="submit"]:hover,
+button[type="submit"]:focus {
+  background-color: #ae3ec9;
+  box-shadow: 0 8px 24px rgba(174, 62, 201, 0.8);
+  outline: none;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .login-container {
+    padding: 2rem 1.5rem;
+  }
+  .login-box h2 {
+    font-size: 1.75rem;
+  }
+}
